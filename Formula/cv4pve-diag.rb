@@ -1,17 +1,17 @@
 class Cv4pveDiag < Formula
   desc "Diagnostic tool for Proxmox VE: checks nodes, VMs, LXC containers and storage for common issues"
   homepage "https://github.com/Corsinvest/cv4pve-diag"
-  version "2.8.0"
+  version "2.9.0"
   license "GPL-3.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/Corsinvest/cv4pve-diag/releases/download/v2.8.0/cv4pve-diag-osx-x64.zip"
-      sha256 "e8c00f0d3747034f8a05293c6ebe28f0fb2a31831d993abaa2bca528be4960a6"
+      url "https://github.com/Corsinvest/cv4pve-diag/releases/download/v2.9.0/cv4pve-diag-osx-x64.zip"
+      sha256 "e58ef353e914dffa273fe1dd6d430e4813635e622832965e8f859c8e52bbc8a1"
     end
     on_arm do
-      url "https://github.com/Corsinvest/cv4pve-diag/releases/download/v2.8.0/cv4pve-diag-osx-arm64.zip"
-      sha256 "af3855800fdc3237ded1c9b7844bf37cbf382f4bc9a26116adf86b1edfebbf9e"
+      url "https://github.com/Corsinvest/cv4pve-diag/releases/download/v2.9.0/cv4pve-diag-osx-arm64.zip"
+      sha256 "2e53af273e41a9e64ff1c14358ae01c87e149e4b46707d7ad9bb9d7ca81cfd4c"
     end
   end
 
